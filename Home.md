@@ -1,9 +1,14 @@
 Welcome to the wal-quotes wiki!
 
+:lock: - only accessible with a secret key
+
 API:
 - `/api/id/:id` - gets a specific quote
 - `/api/random` - gets a random quote
 - `/api/daily` - gets a daily quote
+- `/api/submissions` - gets all user submisions :lock:
+    - `/api/submissions/:id` - gets a specific user submission:
+        - `?action=[accept|reject]`
 
 The URL without `/api/` is a human-readable website.
 
