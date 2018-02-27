@@ -1,8 +1,9 @@
 # Models
 ```
 Quote {
+    id: int
     message: String
-    date: [Date | String]
-    annotation: String
+    date: String(optional)
+    annotation: String(optional)
 }
 ```
