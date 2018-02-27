@@ -10,8 +10,8 @@ The URL without `/api/` is a human-readable website.
 Output is going to be in JSON format. A typical response contains, besides the quote, the metadata, such as data and annotation. Example:
 ```json
 {
-    "quote": "Przyszedł i opindala mi na lekcji."
-    "date": "13.02.2018"
+    "quote": "Przyszedł i opindala mi na lekcji.",
+    "date": "13.02.2018",
     "annotation": "chodziło o bułkę xD"
 }
 ```
