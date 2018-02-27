@@ -1,6 +1,16 @@
 Welcome to the wal-quotes wiki!
 
 API:
-`/id/:id` - gets a specific quote
-`/random` - gets a random quote
-`/daily` - gets a daily quote
+- `/api/id/:id` - gets a specific quote
+- `/api/random` - gets a random quote
+- `/api/daily` - gets a daily quote
+The URL without `/api/` is a human-readable website.
+
+Output is going to be in JSON format. A typical response contains, besides the quote, the metadata, such as data and annotation. Example:
+```json
+{
+    "quote": "Przyszedł i opindala mi na lekcji."
+    "date": "13.02.2018"
+    "annotation": "chodziło o bułkę xD"
+}
+```
