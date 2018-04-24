@@ -1,5 +1,8 @@
 Welcome to the wal-quotes wiki!
 
+**DOCS ARE AVAILABLE [HERE](https://alo-quotes.tk/api/docs)**
+
+
 :lock: - only accessible with a secret key
 
 API:
